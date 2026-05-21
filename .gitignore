@@ -1,0 +1,21 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Java
+target/
+**/target/
+application-local.yml
+
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.log
+*.local
+
+# Runtime files
+tmp/
+logs/
